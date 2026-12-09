@@ -1,0 +1,680 @@
+[
+  {
+    "id": "01-variables",
+    "title": "Variables, primitives, and reference assignment",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example01.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example01.java",
+    "expectedCSharp": [
+      "orders: 2",
+      "integer division: 2"
+    ],
+    "expectedJava": [
+      "orders: 2",
+      "integer division: 2"
+    ]
+  },
+  {
+    "id": "02-control-flow",
+    "title": "Conditionals, loops, and switch expressions",
+    "level": "Foundation",
+    "javaSince": "14",
+    "csharp": "CSharpExamples/Examples/Example02.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example02.java",
+    "expectedCSharp": [
+      "total: 10",
+      "large"
+    ],
+    "expectedJava": [
+      "total: 10",
+      "large"
+    ]
+  },
+  {
+    "id": "03-methods",
+    "title": "Methods, overloads, and arguments",
+    "level": "Foundation",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example03.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example03.java",
+    "expectedCSharp": [
+      "sum: 5",
+      "Hi Henrique",
+      "Hello Henrique"
+    ],
+    "expectedJava": [
+      "sum: 5",
+      "Hi Henrique",
+      "Hello Henrique"
+    ]
+  },
+  {
+    "id": "04-nullability",
+    "title": "Nulls, nullable values, and Optional",
+    "level": "Foundation",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example04.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example04.java",
+    "expectedCSharp": [
+      "UNKNOWN",
+      "age: 0"
+    ],
+    "expectedJava": [
+      "UNKNOWN",
+      "age: 0"
+    ]
+  },
+  {
+    "id": "05-strings",
+    "title": "String equality, Unicode, and builders",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example05.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example05.java",
+    "expectedCSharp": [
+      "same text: true",
+      "same object: false",
+      "Java|C#|"
+    ],
+    "expectedJava": [
+      "same text: true",
+      "same object: false",
+      "Java|C#|"
+    ]
+  },
+  {
+    "id": "06-collections",
+    "title": "Lists, sets, maps, and missing keys",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example06.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example06.java",
+    "expectedCSharp": [
+      "distinct: 2",
+      "Ana: 2",
+      "missing: false"
+    ],
+    "expectedJava": [
+      "distinct: 2",
+      "Ana: 2",
+      "missing: false"
+    ]
+  },
+  {
+    "id": "07-equality",
+    "title": "Value equality and hash keys",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example07.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example07.java",
+    "expectedCSharp": [
+      "quantity: 10"
+    ],
+    "expectedJava": [
+      "quantity: 10"
+    ]
+  },
+  {
+    "id": "08-records",
+    "title": "Records and shallow immutability",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example08.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example08.java",
+    "expectedCSharp": [
+      "original: Henrique",
+      "renamed: Henry",
+      "shared tags: 2"
+    ],
+    "expectedJava": [
+      "original: Henrique",
+      "renamed: Henry",
+      "shared tags: 2"
+    ]
+  },
+  {
+    "id": "09-inheritance",
+    "title": "Inheritance and virtual dispatch",
+    "level": "Foundation",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example09.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example09.java",
+    "expectedCSharp": [
+      "woof"
+    ],
+    "expectedJava": [
+      "woof"
+    ]
+  },
+  {
+    "id": "10-dependency-injection",
+    "title": "Interfaces and constructor injection",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example10.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example10.java",
+    "expectedCSharp": [
+      "price: 42"
+    ],
+    "expectedJava": [
+      "price: 42"
+    ]
+  },
+  {
+    "id": "11-generics",
+    "title": "Generic methods and runtime type erasure",
+    "level": "Foundation",
+    "javaSince": "9",
+    "csharp": "CSharpExamples/Examples/Example11.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example11.java",
+    "expectedCSharp": [
+      "first: 7",
+      "same runtime generic type: false"
+    ],
+    "expectedJava": [
+      "first: 7",
+      "same runtime generic type: true"
+    ]
+  },
+  {
+    "id": "12-variance",
+    "title": "Generic variance and producer/consumer roles",
+    "level": "Foundation",
+    "javaSince": "9",
+    "csharp": "CSharpExamples/Examples/Example12.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example12.java",
+    "expectedCSharp": [
+      "copied: 1"
+    ],
+    "expectedJava": [
+      "copied: 1"
+    ]
+  },
+  {
+    "id": "13-lambdas",
+    "title": "Lambdas, delegates, and functional interfaces",
+    "level": "Foundation",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example13.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example13.java",
+    "expectedCSharp": [
+      "expensive: true",
+      "taxed: 14"
+    ],
+    "expectedJava": [
+      "expensive: true",
+      "taxed: 14"
+    ]
+  },
+  {
+    "id": "14-pipelines",
+    "title": "LINQ and Stream filtering and mapping",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example14.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example14.java",
+    "expectedCSharp": [
+      "20,40"
+    ],
+    "expectedJava": [
+      "20,40"
+    ]
+  },
+  {
+    "id": "15-grouping",
+    "title": "Grouping, aggregation, and duplicate keys",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example15.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example15.java",
+    "expectedCSharp": [
+      "BR: 20",
+      "US: 15"
+    ],
+    "expectedJava": [
+      "BR: 20",
+      "US: 15"
+    ]
+  },
+  {
+    "id": "16-lazy-evaluation",
+    "title": "Deferred execution and stream reuse",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example16.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example16.java",
+    "expectedCSharp": [
+      "first: 2",
+      "second: 2"
+    ],
+    "expectedJava": [
+      "first: 2",
+      "second: stream already consumed"
+    ]
+  },
+  {
+    "id": "17-pattern-matching",
+    "title": "Sealed hierarchies and pattern matching",
+    "level": "Foundation",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example17.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example17.java",
+    "expectedCSharp": [
+      "radius: 3"
+    ],
+    "expectedJava": [
+      "radius: 3"
+    ]
+  },
+  {
+    "id": "18-exceptions",
+    "title": "Checked and unchecked exceptions",
+    "level": "Foundation",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example18.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example18.java",
+    "expectedCSharp": [
+      "handled I/O failure"
+    ],
+    "expectedJava": [
+      "handled I/O failure"
+    ]
+  },
+  {
+    "id": "19-resource-cleanup",
+    "title": "Deterministic resource cleanup",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example19.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example19.java",
+    "expectedCSharp": [
+      "using resource",
+      "closed"
+    ],
+    "expectedJava": [
+      "using resource",
+      "closed"
+    ]
+  },
+  {
+    "id": "20-money",
+    "title": "Decimal arithmetic and rounding",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example20.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example20.java",
+    "expectedCSharp": [
+      "21.89",
+      "numeric equality: true"
+    ],
+    "expectedJava": [
+      "21.89",
+      "numeric equality: true"
+    ]
+  },
+  {
+    "id": "21-dates",
+    "title": "Instants, offsets, and calendar dates",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example21.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example21.java",
+    "expectedCSharp": [
+      "UTC hour: 18",
+      "offset hour: 15",
+      "days: 1"
+    ],
+    "expectedJava": [
+      "UTC hour: 18",
+      "offset hour: 15",
+      "days: 1"
+    ]
+  },
+  {
+    "id": "22-files",
+    "title": "UTF-8 files and cleanup",
+    "level": "Foundation",
+    "javaSince": "11",
+    "csharp": "CSharpExamples/Examples/Example22.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example22.java",
+    "expectedCSharp": [
+      "lines: 2"
+    ],
+    "expectedJava": [
+      "lines: 2"
+    ]
+  },
+  {
+    "id": "23-serialization",
+    "title": "XML parsing and serialization boundaries",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example23.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example23.java",
+    "expectedCSharp": [
+      "id: 42",
+      "customer: Henrique"
+    ],
+    "expectedJava": [
+      "id: 42",
+      "customer: Henrique"
+    ]
+  },
+  {
+    "id": "24-regex",
+    "title": "Regular expressions and named groups",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example24.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example24.java",
+    "expectedCSharp": [
+      "id: 42"
+    ],
+    "expectedJava": [
+      "id: 42"
+    ]
+  },
+  {
+    "id": "25-reflection",
+    "title": "Reflection and member discovery",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example25.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example25.java",
+    "expectedCSharp": [
+      "Henrique"
+    ],
+    "expectedJava": [
+      "Henrique"
+    ]
+  },
+  {
+    "id": "26-metadata",
+    "title": "Attributes and runtime annotations",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example26.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example26.java",
+    "expectedCSharp": [
+      "route: /orders"
+    ],
+    "expectedJava": [
+      "route: /orders"
+    ]
+  },
+  {
+    "id": "27-async-composition",
+    "title": "Task/await and CompletableFuture composition",
+    "level": "Advanced",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example27.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example27.java",
+    "expectedCSharp": [
+      "answer: 42"
+    ],
+    "expectedJava": [
+      "answer: 42"
+    ]
+  },
+  {
+    "id": "28-fan-out",
+    "title": "Concurrent fan-out and ordered aggregation",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example28.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example28.java",
+    "expectedCSharp": [
+      "sum: 30"
+    ],
+    "expectedJava": [
+      "sum: 30"
+    ]
+  },
+  {
+    "id": "29-partial-failure",
+    "title": "Partial results and exception recovery",
+    "level": "Advanced",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example29.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example29.java",
+    "expectedCSharp": [
+      "profile: Henrique",
+      "recommendations: unavailable"
+    ],
+    "expectedJava": [
+      "profile: Henrique",
+      "recommendations: unavailable"
+    ]
+  },
+  {
+    "id": "30-cancellation",
+    "title": "Cooperative cancellation and interruption",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example30.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example30.java",
+    "expectedCSharp": [
+      "worker acknowledged cancellation"
+    ],
+    "expectedJava": [
+      "worker acknowledged cancellation"
+    ]
+  },
+  {
+    "id": "31-timeouts",
+    "title": "Timing out a wait versus stopping work",
+    "level": "Advanced",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example31.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example31.java",
+    "expectedCSharp": [
+      "wait timed out",
+      "source result: 42"
+    ],
+    "expectedJava": [
+      "wait timed out",
+      "source result: 42"
+    ]
+  },
+  {
+    "id": "32-execution-model",
+    "title": "CPU work and virtual-thread blocking work",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example32.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example32.java",
+    "expectedCSharp": [
+      "sum: 5050",
+      "model: ThreadPool CPU offload"
+    ],
+    "expectedJava": [
+      "sum: 5050",
+      "model: virtual thread with blocking-style wait"
+    ]
+  },
+  {
+    "id": "33-locking",
+    "title": "Locks and shared-state invariants",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example33.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example33.java",
+    "expectedCSharp": [
+      "counter: 4000"
+    ],
+    "expectedJava": [
+      "counter: 4000"
+    ]
+  },
+  {
+    "id": "34-atomics",
+    "title": "Atomic counters and compare-and-swap",
+    "level": "Advanced",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example34.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example34.java",
+    "expectedCSharp": [
+      "won: true",
+      "state: 1"
+    ],
+    "expectedJava": [
+      "won: true",
+      "state: 1"
+    ]
+  },
+  {
+    "id": "35-concurrent-maps",
+    "title": "Concurrent maps and atomic per-key updates",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example35.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example35.java",
+    "expectedCSharp": [
+      "orders: 4000"
+    ],
+    "expectedJava": [
+      "orders: 4000"
+    ]
+  },
+  {
+    "id": "36-bounded-concurrency",
+    "title": "Semaphores and downstream concurrency limits",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example36.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example36.java",
+    "expectedCSharp": [
+      "within limit: true"
+    ],
+    "expectedJava": [
+      "within limit: true"
+    ]
+  },
+  {
+    "id": "37-producer-consumer",
+    "title": "Bounded channels and blocking queues",
+    "level": "Advanced",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example37.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example37.java",
+    "expectedCSharp": [
+      "sum: 6"
+    ],
+    "expectedJava": [
+      "sum: 6"
+    ]
+  },
+  {
+    "id": "38-http",
+    "title": "Real HTTP calls against a local test server",
+    "level": "Backend",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example38.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example38.java",
+    "expectedCSharp": [
+      "status: 200",
+      "order: 42"
+    ],
+    "expectedJava": [
+      "status: 200",
+      "order: 42"
+    ]
+  },
+  {
+    "id": "39-retry",
+    "title": "Bounded retries and transient failures",
+    "level": "Backend",
+    "javaSince": "8",
+    "csharp": "CSharpExamples/Examples/Example39.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example39.java",
+    "expectedCSharp": [
+      "result: ok",
+      "attempts: 3"
+    ],
+    "expectedJava": [
+      "result: ok",
+      "attempts: 3"
+    ]
+  },
+  {
+    "id": "40-transaction-boundary",
+    "title": "Atomic commit boundaries with an in-memory model",
+    "level": "Backend",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example40.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example40.java",
+    "expectedCSharp": [
+      "rolled back",
+      "balances: 100,0",
+      "balances: 70,30"
+    ],
+    "expectedJava": [
+      "rolled back",
+      "balances: 100,0",
+      "balances: 70,30"
+    ]
+  },
+  {
+    "id": "41-result-types",
+    "title": "Explicit outcomes with records and sealed types",
+    "level": "Backend",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example41.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example41.java",
+    "expectedCSharp": [
+      "missing: order-42"
+    ],
+    "expectedJava": [
+      "missing: order-42"
+    ]
+  },
+  {
+    "id": "42-idempotency",
+    "title": "Concurrent idempotent requests with payload validation",
+    "level": "Backend",
+    "javaSince": "21",
+    "csharp": "CSharpExamples/Examples/Example42.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example42.java",
+    "expectedCSharp": [
+      "unique results: 1",
+      "executions: 1",
+      "payload conflict"
+    ],
+    "expectedJava": [
+      "unique results: 1",
+      "executions: 1",
+      "payload conflict"
+    ]
+  },
+  {
+    "id": "43-immutable-snapshots",
+    "title": "Read-only views versus defensive snapshots",
+    "level": "Foundation",
+    "javaSince": "10",
+    "csharp": "CSharpExamples/Examples/Example43.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example43.java",
+    "expectedCSharp": [
+      "view size: 2",
+      "snapshot size: 1"
+    ],
+    "expectedJava": [
+      "view size: 2",
+      "snapshot size: 1"
+    ]
+  },
+  {
+    "id": "44-sorting",
+    "title": "Comparators and deterministic multi-key sorting",
+    "level": "Foundation",
+    "javaSince": "16",
+    "csharp": "CSharpExamples/Examples/Example44.cs",
+    "java": "JavaExamples/src/main/java/comparison/Example44.java",
+    "expectedCSharp": [
+      "Zoe,Ana,Bia"
+    ],
+    "expectedJava": [
+      "Zoe,Ana,Bia"
+    ]
+  }
+]
